@@ -1,0 +1,9 @@
+{application, step,
+ [{description, "step"},
+  {vsn, git},
+  {modules, ["@@MODULES@@"]},
+%%  {mod, {step_app, []}},
+%%  {registered, [step_srv]},
+  {env, []},
+  {applications,[kernel,stdlib]}
+  ]}.
